@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav id="navbar">
+        <div class="menu-toggle" id="menuToggle">
+            <i class="fas fa-bars"></i>
+        </div>
+        <div class="nav-links" id="navLinks">
+            <a href="#home"><i class="fas fa-home"></i><span class="nav-label" data-key="navHome">Accueil</span></a>
+            <a href="#about"><i class="fas fa-user"></i><span class="nav-label" data-key="navAbout">À propos</span></a>
+            <a href="#cv"><i class="fas fa-file-alt"></i><span class="nav-label" data-key="navCV">Parcours</span></a>
+            <a href="#portfolio"><i class="fas fa-briefcase"></i><span class="nav-label" data-key="navPortfolio">Portfolio</span></a>
+            <a href="#services"><i class="fas fa-cogs"></i><span class="nav-label" data-key="navServices">Services</span></a>
+            <a href="#contact"><i class="fas fa-envelope"></i><span class="nav-label" data-key="navContact">Contact</span></a>
+            <a href="#" id="langChangeBtn"><i class="fas fa-globe"></i><span class="nav-label" data-key="navLang">Langue</span></a>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home">
+            <div class="home-content">
+                <div class="profile-photo">
+                    <img src="Img/Miantsa.jpg" alt="Photo de profil" loading="eager" decoding="async">
+                </div>
+                <div class="home-text">
+                    <h2>Tafita RAKOTO</h2>
+                    <p class="typed-text" data-key="typedTextPlaceholder">Infographiste Designer/Monteur Video/Développeur Web/Motion Designer</p>
+                    <a href="#contact" class="btn-cta" data-key="homeCTA">Travaillons ensemble</a>
+                </div>
+                <div class="home-info">
+                    <div class="info-item">
+                        <i class="fas fa-birthday-cake"></i>
+                        <strong data-key="homeAge">Age:</strong> 32 Ans
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <strong data-key="homePhone">Téléphone:</strong> +261 34 32 096 32
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <strong data-key="homeAddress">Adresse:</strong> Ilanivato, Anosipatrana
+                    </div>
+
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <strong data-key="homeEmail">Email:</strong> <a href="mailto:miantsaandriamiantsa2@gmail.com">miantsaandriamiantsa2@gmail.com</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <h2 data-key="aboutTitle">À propos</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p data-key="aboutText">Studio photographer & Infographiste senior avec plus de 7 ans d’expérience, j’accompagne entreprises et créateurs dans la conception d’identités visuelles fortes et mémorables.<br><br>Passionné par le design et la communication, j’ai réalisé plus de 130 projets pour 87 clients satisfaits, allant du logo au site web, en passant par la photographie studio et la vidéo promotionnelle.<br><br>Ma mission : transformer vos idées en visuels impactants qui racontent une histoire et captent l’attention.</p>
+                </div>
+                
+
+            </div>
+            
+
+            
+
+            
+            <div class="stats">
+                <div class="stat-item">
+                    <i class="fas fa-users stat-icon"></i>
+                    <div class="stat-number" data-target="87">0</div>
+                    <div class="stat-label" data-key="statsClients">Clients satisfaits</div>
+                    <div class="stat-desc" data-key="statsClientsDesc">Depuis 2017,87 collaborations réussies</div>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-project-diagram stat-icon"></i>
+                    <div class="stat-number" data-target="132">0</div>
+                    <div class="stat-label" data-key="statsProjects">Projets réalisés</div>
+                    <div class="stat-desc" data-key="statsProjectsDesc">Affiches, vidéos, identités, contenus numériques</div>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-clock stat-icon"></i>
+                    <div class="stat-number" data-target="1680">0</div>
+                    <div class="stat-label" data-key="statsHours">Heures de travail</div>
+                    <div class="stat-desc" data-key="statsHoursDesc">Avec concentration et musique en fond</div>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-coffee stat-icon"></i>
+                    <div class="stat-number" data-target="2300">0</div>
+                    <div class="stat-label" data-key="statsCoffee">Tasses de café</div>
+                    <div class="stat-desc" data-key="statsCoffeeDesc">Pour garder le rythme et l'inspiration</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="cv">
+            <h2 data-key="cvTitle">Parcours Professionnel</h2>
+            
+            <div class="cv-intro">
+                
+                <p data-key="cvIntro"><strong>Je suis prêt à relever n'importe quel défi, à donner toutes mes compétences et savoir-faire.</strong></p>
+            </div>
+            
+            <div class="cv-timeline-container">
+                <div class="cv-timeline">
+                    <h3 data-key="cvExperienceTitle"><i class="fas fa-briefcase"></i> Expérience Professionnelle</h3>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-year">2025 - Présent</div>
+                            <h4><i class="fas fa-gem"></i> AV Création Madagascar</h4>
+                            <p class="job-title" data-key="cvJob1Title">Infographiste Senior & Photographe Studio</p>
+                            <ul class="job-tasks">
+                                <li data-key="cvJob1Task1">Retouche photo haute qualité pour bijouterie de luxe</li>
+                                <li data-key="cvJob1Task2">Création de contenus visuels pour réseaux sociaux</li>
+                                <li data-key="cvJob1Task3">Montage vidéo promotionnel et publicitaire</li>
+                                <li data-key="cvJob1Task4">Photographie produit en studio professionnel</li>
+                            </ul>
+                            <div class="job-skills">
+                                <span class="skill-tag">Photoshop</span>
+                                <span class="skill-tag">Photographie</span>
+                                <span class="skill-tag">Retouche</span>
+                            </div>
+                            <a href="#portfolio" class="timeline-link" data-key="cvJob1Link">Voir les réalisations <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-year">2024</div>
+                            <h4><i class="fas fa-vote-yea"></i> Campagnes Électorales</h4>
+                            <p class="job-title" data-key="cvJob2Title">Designer Graphique - Communication Politique</p>
+                            <ul class="job-tasks">
+                                <li data-key="cvJob2Task1">Conception d'affiches électorales pour TIM et FIRAISANKINA</li>
+                                <li data-key="cvJob2Task2">Création de flyers et supports de communication</li>
+                                <li data-key="cvJob2Task3">Mise en page de journaux et résultats TV</li>
+                                <li data-key="cvJob2Task4">Identité visuelle de campagne complète</li>
+                            </ul>
+                            <div class="job-skills">
+                                <span class="skill-tag">Illustrator</span>
+                                <span class="skill-tag">InDesign</span>
+                                <span class="skill-tag">Communication</span>
+                            </div>
+                            <a href="#portfolio" class="timeline-link" data-key="cvJob2Link">Voir les réalisations <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-year">2017 - 2024</div>
+                            <h4><i class="fas fa-laptop"></i> Freelance Designer</h4>
+                            <p class="job-title" data-key="cvJob3Title">Infographiste Indépendant</p>
+                            <ul class="job-tasks">
+                                <li data-key="cvJob3Task1">87 clients satisfaits sur Facebook, Upwork et ComeUp</li>
+                                <li data-key="cvJob3Task2">132 projets réalisés (logos, affiches, vidéos)</li>
+                                <li data-key="cvJob3Task3">Spécialisation en identité visuelle et branding</li>
+                                <li data-key="cvJob3Task4">Développement d'une clientèle internationale</li>
+                            </ul>
+                            <div class="job-skills">
+                                <span class="skill-tag">Branding</span>
+                                <span class="skill-tag">Web Design</span>
+                                <span class="skill-tag">Freelancing</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-year">2014 - 2024</div>
+                            <h4><i class="fas fa-store"></i> Serre à Sera Ambolokandrina</h4>
+                            <p class="job-title" data-key="cvJob4Title">Graphiste & Chef d'Équipe</p>
+                            <ul class="job-tasks">
+                                <li data-key="cvJob4Task1">Création d'affiches publicitaires et visuels cabaret</li>
+                                <li data-key="cvJob4Task2">Conception de cartes de menu et supports print</li>
+                                <li data-key="cvJob4Task3">Management d'équipe et formation junior</li>
+                                <li data-key="cvJob4Task4">Gestion de caisse et responsabilité de salle</li>
+                            </ul>
+                            <div class="job-skills">
+                                <span class="skill-tag">Print Design</span>
+                                <span class="skill-tag">Management</span>
+                                <span class="skill-tag">Formation</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-separator">
+                        <h3 data-key="cvEducationTitle"><i class="fas fa-graduation-cap"></i> Formation & Diplômes</h3>
+                    </div>
+                    
+                    <div class="timeline-item education">
+                        <div class="timeline-dot education-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-year">2013</div>
+                            <h4 data-key="cvEdu1Title"><i class="fas fa-paint-brush"></i> Formation Graphisme</h4>
+                            <p class="job-title">Centre de Formation Professionnelle</p>
+                            <ul class="job-tasks">
+                                <li data-key="cvEdu1Task1">Conception graphique (Photoshop, Illustrator, InDesign)</li>
+                                <li data-key="cvEdu1Task2">Création de logos et chartes graphiques</li>
+                                <li data-key="cvEdu1Task3">Mise en page et design éditorial (brochures, flyers, affiches)</li>
+                                <li data-key="cvEdu1Task4">Retouche photo et optimisation d'images pour le web</li>
+                                <li data-key="cvEdu1Task5">Initiation au motion design et montage vidéo</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item education">
+                        <div class="timeline-dot education-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-year">2013</div>
+                            <h4 data-key="cvEdu2Title"><i class="fas fa-drafting-compass"></i> BACC Technique</h4>
+                            <p class="job-title" data-key="cvEdu2Subtitle">Dessinateur Mettreur - LTP Ambohidratrimo</p>
+                            <ul class="job-tasks">
+                                <li data-key="cvEdu2Task1">Techniques de dessin technique et architectural</li>
+                                <li data-key="cvEdu2Task2">Métré et calculs de construction</li>
+                                <li data-key="cvEdu2Task3">Lecture de plans et schémas techniques</li>
+                                <li data-key="cvEdu2Task4">Bases de la conception assistée par ordinateur</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item education">
+                        <div class="timeline-dot education-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-year">2012</div>
+                            <h4 data-key="cvEdu3Title"><i class="fas fa-certificate"></i> BEP Technique</h4>
+                            <p class="job-title" data-key="cvEdu3Subtitle">Mention Assez Bien - LTP Ambohidratrimo</p>
+                            <ul class="job-tasks">
+                                <li data-key="cvEdu3Task1">Formation technique de base</li>
+                                <li data-key="cvEdu3Task2">Mathématiques appliquées</li>
+                                <li data-key="cvEdu3Task3">Technologie des matériaux</li>
+                                <li data-key="cvEdu3Task4">Initiation aux outils professionnels</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cv-skills-right">
+                    <h3 data-key="cvToolsTitle"><i class="fas fa-cogs"></i> Outils</h3>
+                    <div class="tool-list">
+                        <div class="tool-item">
+                            <div class="tool-info">
+                                <img src="Img/Photoshop_2acee792.png" alt="Photoshop" class="tool-logo" loading="eager" decoding="async">
+                                <span>Adobe Photoshop</span>
+                            </div>
+                            <div class="circular-progress" data-percentage="90">
+                                <svg class="progress-ring" width="50" height="50">
+                                    <circle class="progress-ring-circle" stroke="#f0f0f0" stroke-width="4" fill="transparent" r="20" cx="25" cy="25"/>
+                                    <circle class="progress-ring-circle progress" stroke="#007bff" stroke-width="4" fill="transparent" r="20" cx="25" cy="25" stroke-dasharray="125.66" stroke-dashoffset="125.66"/>
+                                </svg>
+                                <div class="progress-text">90</div>
+                            </div>
+                        </div>
+                        <div class="tool-item">
+                            <div class="tool-info">
+                                <img src="Img/Adobe Illustrator 2019_6e10bbfa.png" alt="Illustrator" class="tool-logo" loading="eager" decoding="async">
+                                <span>Adobe Illustrator</span>
+                            </div>
+                            <div class="circular-progress" data-percentage="90">
+                                <svg class="progress-ring" width="50" height="50">
+                                    <circle class="progress-ring-circle" stroke="#f0f0f0" stroke-width="4" fill="transparent" r="20" cx="25" cy="25"/>
+                                    <circle class="progress-ring-circle progress" stroke="#ff6b35" stroke-width="4" fill="transparent" r="20" cx="25" cy="25" stroke-dasharray="125.66" stroke-dashoffset="125.66"/>
+                                </svg>
+                                <div class="progress-text">90</div>
+                            </div>
+                        </div>
+                        <div class="tool-item">
+                            <div class="tool-info">
+                                <img src="Img/indesign.png" alt="InDesign" class="tool-logo" loading="eager" decoding="async">
+                                <span>Adobe InDesign</span>
+                            </div>
+                            <div class="circular-progress" data-percentage="75">
+                                <svg class="progress-ring" width="50" height="50">
+                                    <circle class="progress-ring-circle" stroke="#f0f0f0" stroke-width="4" fill="transparent" r="20" cx="25" cy="25"/>
+                                    <circle class="progress-ring-circle progress" stroke="#ff006e" stroke-width="4" fill="transparent" r="20" cx="25" cy="25" stroke-dasharray="125.66" stroke-dashoffset="125.66"/>
+                                </svg>
+                                <div class="progress-text">75</div>
+                            </div>
+                        </div>
+                        <div class="tool-item">
+                            <div class="tool-info">
+                                <img src="Img/Adobe Premiere Pro_ccadd21e.png" alt="Premiere Pro" class="tool-logo" loading="eager" decoding="async">
+                                <span>Premiere Pro</span>
+                            </div>
+                            <div class="circular-progress" data-percentage="85">
+                                <svg class="progress-ring" width="50" height="50">
+                                    <circle class="progress-ring-circle" stroke="#f0f0f0" stroke-width="4" fill="transparent" r="20" cx="25" cy="25"/>
+                                    <circle class="progress-ring-circle progress" stroke="#8338ec" stroke-width="4" fill="transparent" r="20" cx="25" cy="25" stroke-dasharray="125.66" stroke-dashoffset="125.66"/>
+                                </svg>
+                                <div class="progress-text">85</div>
+                            </div>
+                        </div>
+                        <div class="tool-item">
+                            <div class="tool-info">
+                                <i class="fab fa-html5"></i>
+                                <span>HTML/CSS/PHP/SQL</span>
+                            </div>
+                            <div class="circular-progress" data-percentage="60">
+                                <svg class="progress-ring" width="50" height="50">
+                                    <circle class="progress-ring-circle" stroke="#f0f0f0" stroke-width="4" fill="transparent" r="20" cx="25" cy="25"/>
+                                    <circle class="progress-ring-circle progress" stroke="#fb8500" stroke-width="4" fill="transparent" r="20" cx="25" cy="25" stroke-dasharray="125.66" stroke-dashoffset="125.66"/>
+                                </svg>
+                                <div class="progress-text">60</div>
+                            </div>
+                        </div>
+                        <div class="tool-item">
+                            <div class="tool-info">
+                                <img src="Img/Figma.png" alt="Figma" class="tool-logo" loading="eager" decoding="async">
+                                <span>FIGMA/XD UI/UX</span>
+                            </div>
+                            <div class="circular-progress" data-percentage="55">
+                                <svg class="progress-ring" width="50" height="50">
+                                    <circle class="progress-ring-circle" stroke="#f0f0f0" stroke-width="4" fill="transparent" r="20" cx="25" cy="25"/>
+                                    <circle class="progress-ring-circle progress" stroke="#ffb700" stroke-width="4" fill="transparent" r="20" cx="25" cy="25" stroke-dasharray="125.66" stroke-dashoffset="125.66"/>
+                                </svg>
+                                <div class="progress-text">55</div>
+                            </div>
+                        </div>
+                        <div class="tool-item">
+                            <div class="tool-info">
+                                <i class="fas fa-camera"></i>
+                                <span>Photographie</span>
+                            </div>
+                            <div class="circular-progress" data-percentage="85">
+                                <svg class="progress-ring" width="50" height="50">
+                                    <circle class="progress-ring-circle" stroke="#f0f0f0" stroke-width="4" fill="transparent" r="20" cx="25" cy="25"/>
+                                    <circle class="progress-ring-circle progress" stroke="#06ffa5" stroke-width="4" fill="transparent" r="20" cx="25" cy="25" stroke-dasharray="125.66" stroke-dashoffset="125.66"/>
+                                </svg>
+                                <div class="progress-text">85</div>
+                            </div>
+                        </div>
+                        <div class="tool-item">
+                            <div class="tool-info">
+                                <i class="fas fa-laptop"></i>
+                                <span>Maintenance PC/Hardware/Software</span>
+                            </div>
+                            <div class="circular-progress" data-percentage="75">
+                                <svg class="progress-ring" width="50" height="50">
+                                    <circle class="progress-ring-circle" stroke="#f0f0f0" stroke-width="4" fill="transparent" r="20" cx="25" cy="25"/>
+                                    <circle class="progress-ring-circle progress" stroke="#3a86ff" stroke-width="4" fill="transparent" r="20" cx="25" cy="25" stroke-dasharray="125.66" stroke-dashoffset="125.66"/>
+                                </svg>
+                                <div class="progress-text">75</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio">
+            <h2 data-key="portfolioTitle">Portfolio</h2>
+            
+            <div class="portfolio-intro">
+                <p data-key="portfolioIntro">Voici une sélection de réalisations conçues avec soin au fil des années. Chaque projet reflète une approche précise, sensible et utile.</p>
+            </div>
+            
+            <div class="portfolio-tabs">
+                <button class="tab-btn active" data-tab="av-creation">
+                    <i class="fas fa-gem"></i>
+                    <span data-key="portfolioTab1">AV Création</span>
+                </button>
+                <button class="tab-btn" data-tab="elections">
+                    <i class="fas fa-vote-yea"></i>
+                    <span data-key="portfolioTab2">Élections</span>
+                </button>
+                <button class="tab-btn" data-tab="branding">
+                    <i class="fas fa-palette"></i>
+                    <span data-key="portfolioTab3">Branding</span>
+                </button>
+                <button class="tab-btn" data-tab="reseau">
+                    <i class="fas fa-share-alt"></i>
+                    <span data-key="portfolioTab4">Réseaux Sociaux/Freelance</span>
+                </button>
+                <button class="tab-btn" data-tab="video-motion">
+                    <i class="fas fa-video"></i>
+                    <span data-key="portfolioTab5">Video/Motion</span>
+                </button>
+            </div>
+            
+            <div class="portfolio-content">
+                <div class="tab-content active" id="av-creation">
+                    <div class="portfolio-grid">
+                        <div class="portfolio-item">
+                            <img src="Img/AV Creation/IMG_9833-1.jpg" alt="AV Création projet" loading="lazy" decoding="async">
+                        </div>
+                        <div class="portfolio-item">
+                            <img src="Img/AV Creation/IMG_9837-1.jpg" alt="AV Création projet" loading="lazy" decoding="async">
+                        </div>
+                        <div class="portfolio-item">
+                            <img src="Img/AV Creation/IMG_9840-1.jpg" alt="AV Création projet" loading="lazy" decoding="async">
+                        </div>
+                        <div class="portfolio-item">
+                            <img src="Img/AV Creation/1.png" alt="AV Création projet" loading="lazy" decoding="async">
+                        </div>
+                        <div class="portfolio-item">
+                            <img src="Img/AV Creation/2.png" alt="AV Création projet" loading="lazy" decoding="async">
+                        </div>
+                        <div class="portfolio-item">
+                            <img src="Img/AV Creation/IMG_9848-1.jpg" alt="AV Création projet" loading="lazy" decoding="async">
+                        </div>
+                        <div class="portfolio-item">
+                            <img src="Img/AV Creation/IMG_9854-1.jpg" alt="AV Création projet" loading="lazy" decoding="async">
+                        </div>
+                        <div class="portfolio-item">
+                            <img src="Img/AV Creation/IMG_9855-1.jpg" alt="AV Création projet" loading="lazy" decoding="async">
+                        </div>
+                        <div class="portfolio-item">
+                            <img src="Img/AV Creation/xe.webp" alt="AV Création projet" loading="lazy" decoding="async">
+                        </div>
+                        <div class="portfolio-item">
+                            <img src="Img/AV Creation/xf.webp" alt="AV Création projet" loading="lazy" decoding="async">
+                        </div>
+                        <div class="portfolio-item">
+                            <img src="Img/AV Creation/xg.webp" alt="AV Création projet" loading="lazy" decoding="async">
+                        </div>
+                        <div class="portfolio-item">
+                            <img src="Img/AV Creation/xh.webp" alt="AV Création projet" loading="lazy" decoding="async">
+                        </div>
+                        <div class="portfolio-item">
+                            <img src="Img/AV Creation/xk.webp" alt="AV Création projet" loading="lazy" decoding="async">
+                        </div>
+                        <div class="portfolio-item">
+                            <img src="Img/AV Creation/xk2.webp" alt="AV Création projet" loading="lazy" decoding="async">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tab-content" id="elections">
+                    <div class="portfolio-grid">
+                        <div class="portfolio-item">
+                            <img src="Img/Election Maire de Madagascar/affiche1.PNG" alt="Élection projet" loading="lazy" decoding="async">
+                        </div>
+                        <div class="portfolio-item">
+                            <img src="Img/Election Maire de Madagascar/ambohipo.PNG" alt="Élection projet" loading="lazy" decoding="async">
+                        </div>
+                        <div class="portfolio-item">
+                            <img src="Img/Election Maire de Madagascar/fidio.webp" alt="Élection projet" loading="lazy" decoding="async">
+                        </div>
+                        <div class="portfolio-item">
+                            <img src="Img/Election Maire de Madagascar/flyersverso.png" alt="Élection projet" loading="lazy" decoding="async">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tab-content" id="branding">
+                    <div class="portfolio-grid">
+                        <div class="portfolio-item">
+                            <img src="Img/Logo/monaco.png" alt="Branding projet" loading="lazy" decoding="async">
+                        </div>
+                        <div class="portfolio-item">
+                            <img src="Img/Logo/Logo AV Creation Gold Final-2.jpg" alt="Branding projet" loading="lazy" decoding="async">
+                        </div>
+                        <div class="portfolio-item">
+                            <img src="Img/Logo/Mamelo Logo Final.jpg" alt="Branding projet" loading="lazy" decoding="async">
+                        </div>
+                        <div class="portfolio-item">
+                            <img src="Img/Logo/ChezBouzy-V2.webp" alt="Branding projet" loading="lazy" decoding="async">
+                        </div>
+                        <div class="portfolio-item">
+                            <img src="Img/Logo/crossfit.png" alt="Branding projet" loading="lazy" decoding="async">
+                        </div>
+                        <div class="portfolio-item">
+                            <img src="Img/Logo/Sweety.png" alt="Branding projet" loading="lazy" decoding="async">
+                        </div>
+                        <div class="portfolio-item">
+                            <img src="Img/Logo/Nyara.jpg" alt="Branding projet" loading="lazy" decoding="async">
+                        </div>
+                        <div class="portfolio-item">
+                            <img src="Img/Logo/bonjour logo.jpg" alt="Branding projet" loading="lazy" decoding="async">
+                        </div>
+                        <div class="portfolio-item">
+                            <img src="Img/Logo/Minae.jpg" alt="Branding projet" loading="lazy" decoding="async">
+                        </div>
+                        <div class="portfolio-item">
+                            <img src="Img/Logo/Flight.png" alt="Branding projet" loading="lazy" decoding="async">
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="tab-content" id="reseau">
+                    <div class="portfolio-grid">
+                        <div class="portfolio-item">
+                            <img src="Img/Reseau/1-4.png" alt="Réseau social projet" loading="lazy" decoding="async">
+                        </div>
+                        <div class="portfolio-item">
+                            <img src="Img/Reseau/1.jpg" alt="Réseau social projet" loading="lazy" decoding="async">
+                        </div>
+                        <div class="portfolio-item">
+                            <img src="Img/Reseau/3-1.png" alt="Réseau social projet" loading="lazy" decoding="async">
+                        </div>
+                        <div class="portfolio-item">
+                            <img src="Img/Reseau/4-1.webp" alt="Réseau social projet" loading="lazy" decoding="async">
+                        </div>
+                        <div class="portfolio-item">
+                            <img src="Img/Reseau/5.webp" alt="Réseau social projet" loading="lazy" decoding="async">
+                        </div>
+                        <div class="portfolio-item">
+                            <img src="Img/Reseau/Gratuit.webp" alt="Réseau social projet" loading="lazy" decoding="async">
+                        </div>
+                        <div class="portfolio-item">
+                            <img src="Img/Reseau/Hallowen.png" alt="Réseau social projet" loading="lazy" decoding="async">
+                        </div>
+                        <div class="portfolio-item">
+                            <img src="Img/Reseau/Light.jpg" alt="Réseau social projet" loading="lazy" decoding="async">
+                        </div>
+                        <div class="portfolio-item">
+                            <img src="Img/Reseau/Tovo.jpg" alt="Réseau social projet" loading="lazy" decoding="async">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="video-motion">
+                    <div class="portfolio-grid">
+                        <div class="portfolio-item video-item">
+                            <video controls preload="none" style="width: 100%; height: 200px; object-fit: cover; border-radius: 10px;" src="Img/Video/Final.mp4">
+                                <source type="video/mp4">
+                                Votre navigateur ne supporte pas la lecture de vidéos.
+                            </video>
+                            <button class="fullscreen-btn" onclick="openVideoFullscreen(this.previousElementSibling)"><i class="fas fa-expand"></i></button>
+                        </div>
+                        <div class="portfolio-item video-item">
+                            <video controls preload="none" style="width: 100%; height: 200px; object-fit: cover; border-radius: 10px;" src="Img/Video/Final2.mp4">
+                                <source type="video/mp4">
+                                Votre navigateur ne supporte pas la lecture de vidéos.
+                            </video>
+                            <button class="fullscreen-btn" onclick="openVideoFullscreen(this.previousElementSibling)"><i class="fas fa-expand"></i></button>
+                        </div>
+                        <div class="portfolio-item video-item">
+                            <video controls preload="none" style="width: 100%; height: 200px; object-fit: cover; border-radius: 10px;" src="Img/Video/01.mp4">
+                                <source type="video/mp4">
+                                Votre navigateur ne supporte pas la lecture de vidéos.
+                            </video>
+                            <button class="fullscreen-btn" onclick="openVideoFullscreen(this.previousElementSibling)"><i class="fas fa-expand"></i></button>
+                        </div>
+                        <div class="portfolio-item video-item">
+                            <video controls preload="none" style="width: 100%; height: 200px; object-fit: cover; border-radius: 10px;" src="Img/Video/02.mp4">
+                                <source type="video/mp4">
+                                Votre navigateur ne supporte pas la lecture de vidéos.
+                            </video>
+                            <button class="fullscreen-btn" onclick="openVideoFullscreen(this.previousElementSibling)"><i class="fas fa-expand"></i></button>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Lightbox -->
+        <div id="lightbox" class="lightbox">
+            <span class="lightbox-close">&times;</span>
+            <span class="lightbox-prev">&#10094;</span>
+            <span class="lightbox-next">&#10095;</span>
+            <img class="lightbox-content" id="lightbox-img">
+        </div>
+        <section id="services">
+            <h2 data-key="servicesTitle">Services</h2>
+            
+            <div class="services-intro">
+                <p data-key="servicesIntro">Voici les services que je propose, pensés pour répondre à vos besoins avec créativité et professionnalisme.</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-item">
+                    <div class="service-icon">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <h3 data-key="service1Title">Communication Visuelle</h3>
+                    <p data-key="service1Desc">Création d'affiches publicitaires, roll-up, bâches, oriflammes et flyers pour tous supports d'impression et écrans.</p>
+                    <div class="service-tags">
+                        <span>Print</span>
+                        <span>Digital</span>
+                        <span>Publicité</span>
+                    </div>
+                </div>
+                
+                <div class="service-item">
+                    <div class="service-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3 data-key="service2Title">Montage Vidéo & Motion</h3>
+                    <p data-key="service2Desc">Montage professionnel pour événements, publicités, réseaux sociaux et création d'animations graphiques percutantes.</p>
+                    <div class="service-tags">
+                        <span>Montage</span>
+                        <span>Animation</span>
+                        <span>Social Media</span>
+                    </div>
+                </div>
+                
+                <div class="service-item">
+                    <div class="service-icon">
+                        <i class="fas fa-trademark"></i>
+                    </div>
+                    <h3 data-key="service3Title">Identité Visuelle</h3>
+                    <p data-key="service3Desc">Design de logos et création d'identités visuelles complètes, vectorisation et déclinaisons multi-supports.</p>
+                    <div class="service-tags">
+                        <span>Logo</span>
+                        <span>Branding</span>
+                        <span>Vectoriel</span>
+                    </div>
+                </div>
+                
+                <div class="service-item">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 data-key="service4Title">UI/UX Design</h3>
+                    <p data-key="service4Desc">Conception de maquettes web, prototypes interactifs et interfaces utilisateur centrées sur l'expérience client.</p>
+                    <div class="service-tags">
+                        <span>UI Design</span>
+                        <span>UX</span>
+                        <span>Prototypage</span>
+                    </div>
+                </div>
+                
+                <div class="service-item">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 data-key="service5Title">Développement Web</h3>
+                    <p data-key="service5Desc">Intégration HTML5/CSS3 responsive avec attention aux détails et respect fidèle des maquettes graphiques.</p>
+                    <div class="service-tags">
+                        <span>HTML/CSS/PHP/SQL/JS</span>
+                        <span>Dynamique/Vitrine/Ecommerce</span>
+                        <span>Intégration</span>
+                    </div>
+                </div>
+                
+                <div class="service-item">
+                    <div class="service-icon">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <h3 data-key="service6Title">Photographie Studio</h3>
+                    <p data-key="service6Desc">Photographie produit en studio, retouche haute qualité et création de visuels pour e-commerce et catalogues.</p>
+                    <div class="service-tags">
+                        <span>Studio</span>
+                        <span>Retouche</span>
+                        <span>E-commerce</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="contact">
+            <h2 data-key="contactTitle">Contact</h2>
+            
+            <div class="contact-intro">
+                <p data-key="contactIntro">Discutons de votre projet. Collaborons ensemble pour donner vie à vos idées.</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3 data-key="contactAddressTitle">Adresse</h3>
+                            <p>Ilanivato, Anosipatrana<br>Antananarivo, Madagascar</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3 data-key="contactPhoneTitle">Téléphone</h3>
+                            <p><a href="tel:+261343209632">+261 34 32 096 32</a><br>
+                            <a href="tel:+261382196238">+261 38 21 962 38</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3 data-key="contactEmailTitle">Email</h3>
+                            <p><a href="mailto:miantsaandriamiantsa2@gmail.com">miantsaandriamiantsa2@gmail.com</a></p>
+                        </div>
+                    </div>
+                </div>
+                
+                
+            </div>
+        </section>
+        
+        <footer>
+            <div class="footer-content">
+                <div class="footer-social">
+                    <a href="https://web.facebook.com/andriamiantsa" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    
+                    <a href="https://www.behance.net/miantsaandriam" aria-label="Behance"><i class="fab fa-behance"></i></a>
+                </div>
+                <p data-key="footerText">Merci de votre visite.<br>
+                Au plaisir d'échanger avec vous autour d'un projet créatif.</p>
+                <div class="footer-bottom">
+                    <p class="footer-signature" data-key="footerRights">&copy; 2026 Tafita RAKOTO — Tous droits réservés.</p>
+                </div>
+            </div>
+            
+        </footer>
+
+        <!-- Language Modal -->
+        <div id="langModal" class="lang-modal">
+            <div class="lang-modal-content">
+                <h2>Bienvenue / Welcome</h2>
+                <p>Veuillez choisir votre langue<br>Please choose your language</p>
+                <div class="lang-options">
+                    <button class="btn-lang" data-lang="fr">
+                        <span>Français</span>
+                    </button>
+                    <button class="btn-lang" data-lang="en">
+                        <span>English</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
